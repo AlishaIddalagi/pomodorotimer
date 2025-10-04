@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="tm.css">
+</head>
+<body>
+    <h1>* Pomodoro Timer *</h1>
+    <div class="container">
+
+        <div id="work-timer" class="timer-display">
+            <p id="w_minutes">25</p>
+            <p class="separator">:</p>
+            <p id="w_seconds">00</p>
+        </div>
+
+        <div id="break-timer" class="timer-display">
+            <p id="b_minutes">05</p>
+            <p class="separator">:</p>
+            <p id="b_seconds">00</p>
+        </div>
+
+        <div class="cycle-info">
+            <p id="counter" class="timer-count">0</p>
+            <p id="counter-label" class="label">Completed Cycles</p>
+        </div>
+        
+        <div class="controls">
+            <button id="start" class="btn">Start</button>
+            <button id="stop" class="btn">Stop</button>
+            <button id="reset" class="btn">Reset</button>
+        </div>
+
+    </div>
+    <script src="pd.js"></script>
+</body>
+</html>
